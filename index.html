@@ -1,10 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ana Estrada · Sports Photographer</title>
-<meta name="description" content="Sports photography and video by Ana Estrada — soccer, basketball, running, team roping, volleyball and golf. Chihuahua, MX ⇄ Seoul, KR.">
+<title>Ana Estrada · Fotografía deportiva en Chihuahua</title>
+<meta name="description" content="Fotografía y video deportivo de Ana Estrada: fútbol, basquetbol, carreras, lazo, voleibol y golf. Chihuahua, México.">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://ana-estrada-fotografia.vercel.app/">
+<meta property="og:title" content="Ana Estrada · Fotografía deportiva">
+<meta property="og:description" content="Partidos, torneos y carreras en Chihuahua. Mira las fotos y cotiza por WhatsApp.">
+<meta property="og:image" content="https://ana-estrada-fotografia.vercel.app/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* VOICE: matchday energy — loud frame, quiet photos.
@@ -44,16 +54,38 @@ a{color:inherit}
 .links{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .links .pill{background:rgba(17,17,17,.35);padding:8px 14px;font-size:13px}
 .links .hot{background:var(--lime);color:var(--ink);border-color:var(--ink)}
-@media(max-width:760px){.links .opt{display:none}}
+.burger,.menu{display:none}
+@media(max-width:760px){
+.links .opt{display:none}
+.links{flex-wrap:nowrap}
+.links .pill{min-height:44px}
+.logo{font-size:26px}
+.burger{display:inline-grid;place-content:center;gap:7px;width:48px;padding:0!important}
+.burger i{width:20px;height:2px;background:currentColor;transition:transform .25s var(--out)}
+.nav.open .burger i:first-child{transform:translateY(4.5px) rotate(45deg)}
+.nav.open .burger i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+.nav.open{background:var(--ink)}
+.nav.open .menu{display:grid;position:absolute;inset:100% 0 auto;max-height:calc(100svh - 70px);overflow:auto;background:var(--ink);padding:6px 16px 24px}
+.menu a{font-size:38px;text-decoration:none;padding:13px 0;border-bottom:1px solid #3a3a3a}
+.menu button{justify-self:start;margin-top:18px;min-height:44px;padding:0;border:0;background:none;color:var(--lime);cursor:pointer}
+}
 </style>
 <nav class="nav" id="nav">
   <a class="logo s" href="#top">ana.estrada</a>
   <div class="links">
-    <a class="pill opt" href="#work" data-es="TRABAJO" data-en="WORK">WORK</a>
-    <a class="pill opt" href="#services" data-es="SERVICIOS" data-en="SERVICES">SERVICES</a>
-    <a class="pill opt" href="#about" data-es="SOBRE MÍ" data-en="ABOUT">ABOUT</a>
-    <button class="pill" type="button" data-lang aria-label="Cambiar idioma / Switch language">ES</button>
-    <a class="pill hot" href="#contact" data-es="COTIZA ↗" data-en="GET A QUOTE ↗">GET A QUOTE ↗</a>
+    <a class="pill opt" href="#work" data-es="TRABAJO" data-en="WORK">TRABAJO</a>
+    <a class="pill opt" href="#services" data-es="SERVICIOS" data-en="SERVICES">SERVICIOS</a>
+    <a class="pill opt" href="#about" data-es="SOBRE MÍ" data-en="ABOUT">SOBRE MÍ</a>
+    <button class="pill opt" type="button" data-lang aria-label="Cambiar idioma / Switch language" data-es="EN" data-en="ES">EN</button>
+    <a class="pill hot" data-wa href="https://wa.me/526146026040" target="_blank" rel="noopener" data-es="COTIZA ↗" data-en="GET A QUOTE ↗">COTIZA ↗</a>
+    <button class="pill burger" type="button" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menú"><i></i><i></i></button>
+  </div>
+  <div class="menu d" id="menu">
+    <a href="#work" data-es="TRABAJO" data-en="WORK">TRABAJO</a>
+    <a href="#services" data-es="SERVICIOS" data-en="SERVICES">SERVICIOS</a>
+    <a href="#about" data-es="SOBRE MÍ" data-en="ABOUT">SOBRE MÍ</a>
+    <a href="#contact" data-es="CONTACTO" data-en="CONTACT">CONTACTO</a>
+    <button class="m" type="button" data-lang data-es="VIEW IN ENGLISH" data-en="VER EN ESPAÑOL">VIEW IN ENGLISH</button>
   </div>
 </nav>
 
@@ -88,20 +120,29 @@ a{color:inherit}
 .mq{display:flex;gap:24px;white-space:nowrap;font-size:30px;animation:mq 22s linear infinite;padding-left:24px}
 .mq span{flex:none}
 @keyframes mq{to{transform:translateX(-50%)}}
-@media(max-width:760px){.hin{grid-template-columns:1fr;bottom:72px}.tag{max-width:none}}
+@media(max-width:760px){
+.hero{min-height:560px}
+.hin{grid-template-columns:1fr;bottom:70px;gap:12px}
+.tag{max-width:none;margin-bottom:8px}
+.cap{margin:0}
+.kick{font-size:11px;letter-spacing:.02em;padding:6px 12px;text-wrap:balance}
+.name{font-size:clamp(46px,17.5vw,120px)}
+.vf{top:84px}.vf i:nth-child(n+3){display:none}
+.rec{top:102px;left:34px}
+}
 </style>
 <header class="hero" id="top" aria-label="Ana Estrada">
-  <div id="slides"></div>
+  <div id="slides"><div class="slide on"><img src="img/web/hero-1600.webp" srcset="img/web/hero-480.webp 480w, img/web/hero-1100.webp 1100w, img/web/hero-1600.webp 1600w" sizes="max(100vw, 150vh)" alt="" fetchpriority="high"></div></div>
   <div class="shade"></div>
   <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="rec m"><b></b><span id="fc">REC · FRAME 001/048</span></div>
   <div class="hin">
     <div>
-      <span class="kick m" data-es="FOTÓGRAFA DEPORTIVA & VIDEO · CHIHUAHUA, MX ⇄ SEÚL, KR" data-en="SPORTS PHOTOGRAPHER & VIDEO · CHIHUAHUA, MX ⇄ SEOUL, KR">SPORTS PHOTOGRAPHER & VIDEO · CHIHUAHUA, MX ⇄ SEOUL, KR</span>
+      <span class="kick m" data-es="FOTOGRAFÍA Y VIDEO DEPORTIVO · CHIHUAHUA, MX ⇄ SEÚL, KR" data-en="SPORTS PHOTOGRAPHER & VIDEO · CHIHUAHUA, MX ⇄ SEOUL, KR">FOTOGRAFÍA Y VIDEO DEPORTIVO · CHIHUAHUA, MX ⇄ SEÚL, KR</span>
       <h1 class="d name"><span>ANA</span><span>ESTRADA</span></h1>
     </div>
     <div>
-      <p class="tag s" data-es="Fotografío el deporte como lo vivo: desde dentro." data-en="I photograph sport the way I live it — from the inside.">I photograph sport the way I live it — from the inside.</p>
+      <p class="tag s" data-es="Fotografío el deporte como lo vivo: desde dentro." data-en="I photograph sport the way I live it — from the inside.">Fotografío el deporte como lo vivo: desde dentro.</p>
       <p class="cap m" id="hcap"></p>
     </div>
   </div>
@@ -115,7 +156,7 @@ a{color:inherit}
 .court .mq{font-size:clamp(40px,5vw,64px);animation-duration:34s;gap:32px}
 </style>
 <section class="court" aria-label="Events">
-  <p class="m" data-es="HE FOTOGRAFIADO EN" data-en="I’VE SHOT COURTSIDE AT">I’VE SHOT COURTSIDE AT</p>
+  <p class="m" data-es="HE FOTOGRAFIADO EN" data-en="I’VE SHOT COURTSIDE AT">HE FOTOGRAFIADO EN</p>
   <div class="d"><div class="mq" id="mq2"></div></div>
 </section>
 
@@ -148,17 +189,27 @@ a{color:inherit}
 .cur{position:fixed;left:0;top:0;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;pointer-events:none;z-index:60;transform:scale(0);transition:transform .35s var(--spring)}
 .cur.on{transform:scale(1)}
 @media(max-width:900px){.wh{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.feat .t{grid-column:auto!important}.feat .t .ph{aspect-ratio:auto!important}}
+@media(max-width:760px){
+.chips{flex-wrap:nowrap;overflow-x:auto;margin:22px -16px 26px;padding:4px 16px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips .pill{flex:none;min-height:44px}
+.grid{columns:2;column-gap:10px}
+.grid .t{margin-bottom:18px!important}
+.grid .chip{display:none}
+.grid figcaption{font-size:11px;letter-spacing:0;line-height:1.4;margin-top:7px}
+}
 @media(pointer:coarse){.cur{display:none}}
+@media(hover:none){.pill:hover,.card:hover,.quote:hover{transform:none}.t.in .ph:hover img{transform:scale(1)}}
 </style>
 <section class="work" id="work">
   <div class="wh">
-    <div><p class="m k" data-es="TRABAJO SELECCIONADO — 48 FOTOS, 6 DEPORTES" data-en="SELECTED WORK — 48 FRAMES, 6 SPORTS">SELECTED WORK — 48 FRAMES, 6 SPORTS</p>
-    <h2 class="d rv" data-es="EL TRABAJO" data-en="THE WORK">THE WORK</h2></div>
-    <p class="s rv" data-es="seis deportes, dos países, una forma de mirar." data-en="six sports, two countries, one way of seeing.">six sports, two countries, one way of seeing.</p>
+    <div><p class="m k" data-es="TRABAJO SELECCIONADO — 48 FOTOS, 6 DEPORTES" data-en="SELECTED WORK — 48 FRAMES, 6 SPORTS">TRABAJO SELECCIONADO — 48 FOTOS, 6 DEPORTES</p>
+    <h2 class="d rv" data-es="EL TRABAJO" data-en="THE WORK">EL TRABAJO</h2></div>
+    <p class="s rv" data-es="seis deportes, dos países, una forma de mirar." data-en="six sports, two countries, one way of seeing.">seis deportes, dos países, una forma de mirar.</p>
   </div>
   <div class="chips" id="chips" role="tablist"></div>
   <div id="gal"></div>
-  <div class="more" id="more"><button class="pill" type="button" id="all" data-es="VER LAS 48 FOTOS →" data-en="SEE ALL 48 FRAMES →">SEE ALL 48 FRAMES →</button></div>
+  <div class="more" id="more"><button class="pill" type="button" id="all" data-es="VER LAS 48 FOTOS →" data-en="SEE ALL 48 FRAMES →">VER LAS 48 FOTOS →</button></div>
 </section>
 <div class="cur m" id="cur" aria-hidden="true">VIEW ↗</div>
 
@@ -178,57 +229,67 @@ a{color:inherit}
 .quote:hover{transform:scale(1.05) rotate(-2deg)}
 .qw{max-width:1320px;margin:0 auto}
 @media(max-width:900px){.cards{grid-template-columns:1fr}}
+@media(max-width:760px){.svc h2{font-size:clamp(40px,13.2vw,90px)}.cards{gap:16px;margin:34px auto 34px}.card{padding:22px 22px 26px}.quote{padding:20px 26px;font-size:clamp(22px,6.6vw,30px);white-space:nowrap}}
 </style>
 <section class="svc" id="services">
-  <p class="m k" data-es="QUÉ HAGO" data-en="WHAT I DO">WHAT I DO</p>
-  <h2 class="d rv" data-es-html="HAGAMOS QUE TU PARTIDO<br>SE VEA ENORME." data-en-html="LET’S MAKE YOUR<br>GAME LOOK BIG.">LET’S MAKE YOUR<br>GAME LOOK BIG.</h2>
+  <p class="m k" data-es="QUÉ HAGO" data-en="WHAT I DO">QUÉ HAGO</p>
+  <h2 class="d rv" data-es-html="HAGAMOS QUE<br>TU PARTIDO SE<br>VEA ENORME." data-en-html="LET’S MAKE YOUR<br>GAME LOOK BIG.">HAGAMOS QUE<br>TU PARTIDO SE<br>VEA ENORME.</h2>
   <div class="cards">
-    <article class="card rv" style="--c:var(--lime)"><div class="d n">01</div><h3 class="d" data-es="COBERTURA DE PARTIDOS Y EVENTOS" data-en="GAME & EVENT COVERAGE">GAME & EVENT COVERAGE</h3><p data-es="Partidos, torneos y carreras fotografiados desde la banca con ojo de atleta. Galería editada, lista para publicar." data-en="Matches, tournaments and races shot from the sideline with an athlete’s eye. Edited gallery, ready to post.">Matches, tournaments and races shot from the sideline with an athlete’s eye. Edited gallery, ready to post.</p></article>
-    <article class="card rv" style="--c:var(--pink)"><div class="d n">02</div><h3 class="d" data-es="CONTENIDO PARA CLUBES" data-en="SOCIAL CONTENT FOR CLUBS">SOCIAL CONTENT FOR CLUBS</h3><p data-es="Fotos de día de partido, retratos de jugadores e historias pensadas para las redes de tu equipo." data-en="Matchday photos, player portraits and stories designed for your team’s feed.">Matchday photos, player portraits and stories designed for your team’s feed.</p></article>
-    <article class="card rv" style="--c:var(--orange)"><div class="d n">03</div><h3 class="d" data-es="VIDEO Y REELS" data-en="VIDEO & REELS">VIDEO & REELS</h3><p data-es="Highlights cortos y detrás de cámaras editados para Instagram y TikTok." data-en="Short-form highlights and behind-the-scenes edits for Instagram and TikTok.">Short-form highlights and behind-the-scenes edits for Instagram and TikTok.</p></article>
+    <article class="card rv" style="--c:var(--lime)"><div class="d n">01</div><h3 class="d" data-es="COBERTURA DE PARTIDOS Y EVENTOS" data-en="GAME & EVENT COVERAGE">COBERTURA DE PARTIDOS Y EVENTOS</h3><p data-es="Partidos, torneos y carreras fotografiados desde la banca con ojo de atleta. Galería editada, lista para publicar." data-en="Matches, tournaments and races shot from the sideline with an athlete’s eye. Edited gallery, ready to post.">Partidos, torneos y carreras fotografiados desde la banca con ojo de atleta. Galería editada, lista para publicar.</p></article>
+    <article class="card rv" style="--c:var(--pink)"><div class="d n">02</div><h3 class="d" data-es="CONTENIDO PARA CLUBES" data-en="SOCIAL CONTENT FOR CLUBS">CONTENIDO PARA CLUBES</h3><p data-es="Fotos de día de partido, retratos de jugadores e historias pensadas para las redes de tu equipo." data-en="Matchday photos, player portraits and stories designed for your team’s feed.">Fotos de día de partido, retratos de jugadores e historias pensadas para las redes de tu equipo.</p></article>
+    <article class="card rv" style="--c:var(--orange)"><div class="d n">03</div><h3 class="d" data-es="VIDEO Y REELS" data-en="VIDEO & REELS">VIDEO Y REELS</h3><p data-es="Highlights cortos y detrás de cámaras editados para Instagram y TikTok." data-en="Short-form highlights and behind-the-scenes edits for Instagram and TikTok.">Highlights cortos y detrás de cámaras editados para Instagram y TikTok.</p></article>
   </div>
-  <div class="qw rv"><a class="quote" href="mailto:anaestrgz@gmail.com?subject=Cotizaci%C3%B3n%20%2F%20Quote" data-es="COTIZA TU EVENTO ↗" data-en="GET A QUOTE FOR YOUR EVENT ↗">GET A QUOTE FOR YOUR EVENT ↗</a></div>
+  <div class="qw rv"><a class="quote" data-wa href="https://wa.me/526146026040" target="_blank" rel="noopener" data-es="COTIZA POR WHATSAPP ↗" data-en="GET A QUOTE ON WHATSAPP ↗">COTIZA POR WHATSAPP ↗</a></div>
 </section>
 
 <style>
 .about{background:var(--pink);padding:clamp(70px,9vw,120px) max(4vw,16px);overflow:hidden}
 .ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,5vw,80px);max-width:1320px;margin:0 auto;align-items:start}
 .pol{position:relative;background:var(--cream);padding:12px;border-radius:4px;box-shadow:10px 10px 0 var(--ink);transform:rotate(-4deg)}
-.pol img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.pol img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
 .pol.rv{transform:translateX(-120px) rotate(-30deg)}.pol.rv.in{transform:rotate(-4deg)}
 .coach{position:absolute;right:-24px;bottom:70px;background:var(--lime);border:3px solid var(--ink);border-radius:999px;padding:10px 22px;font-size:30px;box-shadow:6px 6px 0 var(--ink);animation:sway 4s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:rotate(8deg)}50%{transform:rotate(-3deg)}}
 .stamp{position:absolute;left:-30px;bottom:-40px;width:170px;height:170px;border-radius:50%;background:var(--cobalt);color:var(--cream);display:grid;place-items:center;text-align:center;font-size:24px;line-height:.95;outline:5px dashed var(--cobalt);outline-offset:9px;transform:rotate(-14deg)}
 .pol.in .stamp{animation:slam .45s ease-in .9s both}
 @keyframes slam{0%{opacity:0;transform:scale(3) rotate(-14deg)}80%{opacity:1;transform:scale(.92) rotate(-14deg)}100%{transform:scale(1) rotate(-14deg)}}
-.about h2{font-size:clamp(72px,11vw,170px)}
+.about h2{font-size:clamp(72px,11vw,170px);line-height:1.1}
 .lead{font-size:clamp(28px,2.8vw,40px);line-height:1.1;margin:26px 0 18px;max-width:700px}
 .about .body{max-width:640px;margin:0}
 .seoul{display:flex;gap:18px;align-items:center;margin-top:30px}
-.seoul img{width:220px;aspect-ratio:3/2;object-fit:cover;border:10px solid var(--cream);box-shadow:8px 8px 0 var(--ink);transform:rotate(5deg)}
-.seoul span{font-size:34px;color:var(--cream)}
+.seoul img{width:220px;height:auto;aspect-ratio:3/2;object-fit:cover;border:10px solid var(--cream);box-shadow:8px 8px 0 var(--ink);transform:rotate(5deg)}
+.seoul span{font-size:34px;color:var(--cream);white-space:nowrap}
 .board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ink);border-radius:20px;box-shadow:10px 10px 0 var(--ink);max-width:1320px;margin:80px auto 0;overflow:hidden}
 .st{display:flex;gap:16px;align-items:center;padding:22px clamp(16px,2.5vw,36px);border-right:2px solid #444;color:var(--cream)}
 .st:last-child{border:0}
 .st .d{font-size:clamp(60px,7vw,104px);color:var(--c)}
 @media(max-width:900px){.ab{grid-template-columns:1fr}.pol{max-width:min(420px,86%);margin-inline:auto}.board{grid-template-columns:repeat(2,minmax(0,1fr))}.st:nth-child(2){border-right:0}}
+@media(max-width:760px){
+.pol{max-width:min(300px,72vw);margin-bottom:26px}
+.coach{right:-18px;bottom:88px;font-size:22px;padding:8px 16px}
+.stamp{left:-18px;bottom:-34px;width:124px;height:124px;font-size:18px;outline-width:4px;outline-offset:6px}
+.seoul{gap:16px}.seoul img{width:min(190px,50vw)}.seoul span{font-size:26px}
+.board{margin-top:48px}
+.st{gap:10px;padding:16px 12px}
+.st .d{font-size:50px}.st .m{font-size:11px;letter-spacing:0;line-height:1.35}
+}
 </style>
 <section class="about" id="about">
-  <p class="m" style="max-width:1320px;margin:0 auto 30px" data-es="SOBRE MÍ" data-en="ABOUT">ABOUT</p>
+  <p class="m" style="max-width:1320px;margin:0 auto 30px" data-es="SOBRE MÍ" data-en="ABOUT">SOBRE MÍ</p>
   <div class="ab">
-    <div class="pol rv"><img src="img/ana.jpg" alt="Ana Estrada" loading="lazy" width="800" height="1200"><div class="coach d" data-es="ENTRENADORA · #10" data-en="COACH · #10">COACH · #10</div><div class="stamp d">GKS<br>SCHOLAR<br>SKKU ’25</div></div>
+    <div class="pol rv"><img src="img/web/ana-1600.webp" alt="Ana Estrada" loading="lazy" width="800" height="1200"><div class="coach d" data-es="ENTRENADORA · #10" data-en="COACH · #10">ENTRENADORA · #10</div><div class="stamp d">GKS<br>SCHOLAR<br>SKKU ’25</div></div>
     <div>
-      <h2 class="d rv" data-es-html="HOLA,<br>SOY ANA." data-en-html="HI,<br>I’M ANA.">HI,<br>I’M ANA.</h2>
-      <p class="lead s rv" data-es="Jugué fútbol 17 años. Hoy lo entreno — y lo fotografío como lo vivo: desde dentro." data-en="I played soccer for 17 years. Now I coach it — and photograph it the way I live it: from the inside.">I played soccer for 17 years. Now I coach it — and photograph it the way I live it: from the inside.</p>
-      <p class="body rv" data-es="Cubro partidos, torneos y carreras en México y Corea del Sur, donde hice un semestre en la Universidad Sungkyunkwan como becaria GKS y jugué en la liga KUSF. Soy ingeniera en Tecnologías Computacionales, así que también hablo el idioma de los datos. Gran parte de mi trabajo es deporte femenil." data-en="I cover games, tournaments and races across Mexico and South Korea, where I spent a semester at Sungkyunkwan University as a GKS scholar and played in the KUSF league. Computer engineer by training, so I speak data too. Much of my work is women’s sport.">I cover games, tournaments and races across Mexico and South Korea, where I spent a semester at Sungkyunkwan University as a GKS scholar and played in the KUSF league. Computer engineer by training, so I speak data too. Much of my work is women’s sport.</p>
-      <div class="seoul rv"><img src="img/corea/corea-03.jpg" alt="KUSF Finals, Seoul" loading="lazy"><span class="d" data-es="SEÚL ’25 ✺" data-en="SEOUL ’25 ✺">SEOUL ’25 ✺</span></div>
+      <h2 class="d rv" data-es-html="HOLA,<br>SOY ANA." data-en-html="HI,<br>I’M ANA.">HOLA,<br>SOY ANA.</h2>
+      <p class="lead s rv" data-es="Jugué fútbol 17 años. Hoy lo entreno — y lo fotografío como lo vivo: desde dentro." data-en="I played soccer for 17 years. Now I coach it — and photograph it the way I live it: from the inside.">Jugué fútbol 17 años. Hoy lo entreno — y lo fotografío como lo vivo: desde dentro.</p>
+      <p class="body rv" data-es="Cubro partidos, torneos y carreras en México y Corea del Sur, donde hice un semestre en la Universidad Sungkyunkwan como becaria GKS y jugué en la liga KUSF. Soy ingeniera en Tecnologías Computacionales, así que también hablo el idioma de los datos. Gran parte de mi trabajo es deporte femenil." data-en="I cover games, tournaments and races across Mexico and South Korea, where I spent a semester at Sungkyunkwan University as a GKS scholar and played in the KUSF league. Computer engineer by training, so I speak data too. Much of my work is women’s sport.">Cubro partidos, torneos y carreras en México y Corea del Sur, donde hice un semestre en la Universidad Sungkyunkwan como becaria GKS y jugué en la liga KUSF. Soy ingeniera en Tecnologías Computacionales, así que también hablo el idioma de los datos. Gran parte de mi trabajo es deporte femenil.</p>
+      <div class="seoul rv"><img src="img/web/corea-03-480.webp" alt="KUSF Finals, Seoul" loading="lazy" width="480" height="320"><span class="d" data-es="SEÚL ’25 ✺" data-en="SEOUL ’25 ✺">SEÚL ’25 ✺</span></div>
     </div>
   </div>
   <div class="board rv" id="board">
-    <div class="st" style="--c:var(--lime)"><span class="d" data-n="17">0</span><span class="m" data-es-html="AÑOS EN<br>LA CANCHA" data-en-html="YEARS ON<br>THE PITCH">YEARS ON<br>THE PITCH</span></div>
-    <div class="st" style="--c:var(--pink)"><span class="d" data-n="6">0</span><span class="m" data-es-html="DEPORTES<br>CUBIERTOS" data-en-html="SPORTS<br>COVERED">SPORTS<br>COVERED</span></div>
-    <div class="st" style="--c:var(--orange)"><span class="d" data-n="2">0</span><span class="m" data-es-html="PAÍSES<br>MX ⇄ KR" data-en-html="COUNTRIES<br>MX ⇄ KR">COUNTRIES<br>MX ⇄ KR</span></div>
-    <div class="st" style="--c:var(--lime)"><span class="d" data-n="48">0</span><span class="m" data-es-html="FOTOS EN<br>ESTA EDICIÓN" data-en-html="FRAMES IN<br>THIS EDIT">FRAMES IN<br>THIS EDIT</span></div>
+    <div class="st" style="--c:var(--lime)"><span class="d" data-n="17">0</span><span class="m" data-es-html="AÑOS EN<br>LA CANCHA" data-en-html="YEARS ON<br>THE PITCH">AÑOS EN<br>LA CANCHA</span></div>
+    <div class="st" style="--c:var(--pink)"><span class="d" data-n="6">0</span><span class="m" data-es-html="DEPORTES<br>CUBIERTOS" data-en-html="SPORTS<br>COVERED">DEPORTES<br>CUBIERTOS</span></div>
+    <div class="st" style="--c:var(--orange)"><span class="d" data-n="2">0</span><span class="m" data-es-html="PAÍSES<br>MX ⇄ KR" data-en-html="COUNTRIES<br>MX ⇄ KR">PAÍSES<br>MX ⇄ KR</span></div>
+    <div class="st" style="--c:var(--lime)"><span class="d" data-n="48">0</span><span class="m" data-es-html="FOTOS EN<br>ESTA EDICIÓN" data-en-html="FRAMES IN<br>THIS EDIT">FOTOS EN<br>ESTA EDICIÓN</span></div>
   </div>
 </section>
 
@@ -249,20 +310,31 @@ a{color:inherit}
 @keyframes by{0%{translate:0 -300px;animation-timing-function:ease-in}25%{translate:0 0;animation-timing-function:ease-out}45%{translate:0 -160px;animation-timing-function:ease-in}65%{translate:0 0;animation-timing-function:ease-out}78%{translate:0 -60px;animation-timing-function:ease-in}90%,100%{translate:0 0}}
 @keyframes spin{from{transform:rotate(900deg)}}
 .ball:not(.go),.ball:not(.go) svg{animation-play-state:paused}
+@media(max-width:760px){
+.btns{display:grid;grid-template-columns:1fr 1fr}
+.btns .pill{justify-content:center;padding:14px 10px;box-shadow:4px 4px 0 var(--ink)}
+.btns .big{grid-column:1/-1;font-size:19px;padding:18px 12px;animation:none}
+.btns .pill:last-child{grid-column:1/-1}
+.ct .foot{margin-top:54px}
+.lets{font-size:22vw}
+.ball{top:180px}
+}
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:90px;padding-top:20px;border-top:2px solid var(--ink)}
 </style>
 <section class="ct" id="contact">
   <div class="w">
-    <p class="m" data-es="DISPONIBLE PARA PROYECTOS" data-en="AVAILABLE FOR PROJECTS">AVAILABLE FOR PROJECTS</p>
-    <h2 class="d lets rv" data-es-html="&lt;span&gt;HABLEMOS&lt;/span&gt;&lt;span&gt;YA.&lt;/span&gt;" data-en-html="&lt;span&gt;LET’S&lt;/span&gt;&lt;span&gt;TALK.&lt;/span&gt;"><span>LET’S</span><span>TALK.</span></h2>
-    <p class="s" data-es="Cobertura de partidos y eventos, contenido para clubes y producción de video. México, Corea — donde sea." data-en="Game & event coverage, social content for clubs, and video production. Mexico, Korea — anywhere.">Game & event coverage, social content for clubs, and video production. Mexico, Korea — anywhere.</p>
+    <p class="m" data-es="DISPONIBLE PARA PROYECTOS" data-en="AVAILABLE FOR PROJECTS">DISPONIBLE PARA PROYECTOS</p>
+    <h2 class="d lets rv" data-es-html="&lt;span&gt;HABLEMOS&lt;/span&gt;&lt;span&gt;YA.&lt;/span&gt;" data-en-html="&lt;span&gt;LET’S&lt;/span&gt;&lt;span&gt;TALK.&lt;/span&gt;"><span>HABLEMOS</span><span>YA.</span></h2>
+    <p class="s" data-es="Cobertura de partidos y eventos, contenido para clubes y producción de video. México, Corea — donde sea." data-en="Game & event coverage, social content for clubs, and video production. Mexico, Korea — anywhere.">Cobertura de partidos y eventos, contenido para clubes y producción de video. México, Corea — donde sea.</p>
     <div class="btns">
-      <a class="pill big" href="mailto:anaestrgz@gmail.com?subject=Cobertura%20deportiva">anaestrgz@gmail.com ↗</a>
-      <a class="pill" href="https://www.instagram.com/anawithacamera_">@anawithacamera_</a>
+      <a class="pill big" data-wa href="https://wa.me/526146026040" target="_blank" rel="noopener" data-es="Escríbeme por WhatsApp ↗" data-en="Message me on WhatsApp ↗">Escríbeme por WhatsApp ↗</a>
+      <a class="pill" href="mailto:anaestrgz@gmail.com?subject=Cobertura%20deportiva" data-es="Correo" data-en="Email">Correo</a>
+      <a class="pill" href="https://www.instagram.com/anawithacamera_">Instagram</a>
+      <a class="pill" href="https://www.tiktok.com/@anawithacamera_">TikTok</a>
       <a class="pill" href="https://www.linkedin.com/in/ana-estrada-84085a29b">LinkedIn</a>
-      <a class="pill" href="CV_Ana_Estrada_EN.pdf" data-es="Descargar CV ↓" data-en="Download CV ↓">Download CV ↓</a>
+      <a class="pill" id="cv" href="CV_Ana_Estrada_Fotografia_Deportiva.pdf" data-es="Descargar CV ↓" data-en="Download CV ↓">Descargar CV ↓</a>
     </div>
-    <div class="foot m"><span>© 2026 ANA ESTRADA — CHIHUAHUA, MX</span><span>+52 614 602 6040</span></div>
+    <div class="foot m"><span>© 2026 ANA ESTRADA — CHIHUAHUA, MX</span><a href="tel:+526146026040">+52 614 602 6040</a></div>
   </div>
   <div class="ball" id="ball" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#FFF4E0" stroke="#111" stroke-width="5"/><path d="M60 38 81 53 73 78H47L39 53Z" fill="#111"/><path d="M60 38V8M81 53l29-9M73 78l18 25M47 78l-18 25M39 53 10 44" stroke="#111" stroke-width="5"/></svg></div>
 </section>
@@ -273,7 +345,10 @@ a{color:inherit}
 .lb img{max-width:100%;max-height:100%;margin:auto;object-fit:contain;animation:lbIn .5s var(--spring)}
 @keyframes lbIn{from{opacity:0;transform:scale(.92)}}
 .lbb{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--cream);padding-top:14px}
-.lbb .pill{color:var(--cream)}
+.lbb .pill{color:var(--cream);min-width:48px;min-height:44px;justify-content:center}
+.lb img{touch-action:pan-y pinch-zoom}
+html.lock{overflow:hidden}
+@media(max-width:760px){.lb{padding:12px 12px max(16px,env(safe-area-inset-bottom))}.lbb{flex-wrap:wrap}.lbb #lbc{order:-1;flex-basis:100%;text-align:center}}
 </style>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo">
   <img id="lbi" alt="">
@@ -288,10 +363,15 @@ const FEAT = ['img/futbol/futbol-07.jpg','img/basquetbol/basquetbol-03.jpg','img
 const HERO = ['img/hero.jpg','img/basquetbol/basquetbol-01.jpg','img/futbol/futbol-06.jpg','img/carreras/carreras-13.jpg'];
 const HERO_CAP = {'img/hero.jpg':{es:'Atajada · Borregos Tec CHI',en:'The save · Borregos Tec CHI'}};
 const COURT = ['ADELITAS DE CHIHUAHUA','LNBP FEMENIL','BORREGOS TEC','BLUE OPEN EXATEC','KUSF SEOUL','MARATÓN CDMX','21K TARAHUMARA','LAZADA EL SILENCIO'];
-let lang = 'en'; try { const s = localStorage.getItem('ae-lang'); if (s === 'es' || s === 'en') lang = s; } catch (e) {}
+let lang = 'es'; try { const s = localStorage.getItem('ae-lang'); if (s === 'es' || s === 'en') lang = s; } catch (e) {}
+// ?lang=en o ?lang=es en el enlace manda sobre lo guardado
+{ const q = new URLSearchParams(location.search).get('lang'); if (q === 'es' || q === 'en') lang = q; }
 let filter = 'feat', list = [], cur = 0, hi = 0;
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// versiones ligeras: img/web/<nombre>-<ancho>.webp
+const web = (src, w) => 'img/web/' + src.split('/').pop().replace('.jpg', '') + '-' + w + '.webp';
+const setOf = p => [480, 1100, 1600].filter(w => w === 1600 || w <= p.w).map(w => `${web(p.src, w)} ${Math.min(w, p.w)}w`).join(', ');
 const byIdx = src => P.findIndex(p => p.src === src);
 const capOf = src => { const p = P[byIdx(src)]; return p ? p[lang] : (HERO_CAP[src] || {})[lang] || ''; };
 
@@ -305,7 +385,15 @@ function marquees() {
 }
 
 // hero slideshow
-$('slides').innerHTML = HERO.map((s, i) => `<div class="slide${i ? '' : ' on'}"><img src="${s}" alt="" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}></div>`).join('');
+// la primera foto ya está en el HTML; las demás se descargan una por una, poco antes de salir
+HERO.slice(1).forEach(() => $('slides').insertAdjacentHTML('beforeend', '<div class="slide"><img alt=""></div>'));
+const slides = document.querySelectorAll('.slide');
+function loadSlide(i) {
+  const im = slides[i].firstElementChild;
+  if (im.src) return;
+  im.sizes = 'max(100vw, 150vh)'; im.srcset = setOf(P[byIdx(HERO[i])]); im.src = web(HERO[i], 1600);
+}
+addEventListener('load', () => loadSlide(1));
 function heroCap() {
   const n = byIdx(HERO[hi]);
   $('fc').textContent = 'REC · FRAME ' + String((n < 0 ? 0 : n) + 1).padStart(3, '0') + '/048';
@@ -313,8 +401,11 @@ function heroCap() {
 }
 setInterval(() => {
   if (document.hidden) return;
-  const s = document.querySelectorAll('.slide');
-  s[hi].classList.remove('on'); hi = (hi + 1) % s.length; s[hi].classList.add('on');
+  const next = (hi + 1) % slides.length, im = slides[next].firstElementChild;
+  loadSlide(next);
+  if (!im.complete || !im.naturalWidth) return;
+  slides[hi].classList.remove('on'); hi = next; slides[hi].classList.add('on');
+  loadSlide((hi + 1) % slides.length);
   const f = $('flash'); f.classList.remove('go'); void f.offsetWidth; f.classList.add('go');
   heroCap();
 }, 6000);
@@ -323,11 +414,15 @@ setInterval(() => {
 function chips() {
   const opts = [['feat', lang === 'es' ? 'DESTACADAS' : 'FEATURED'], ['all', lang === 'es' ? 'TODAS' : 'ALL'], ...words.map(w => [w, SPORTS[w][lang]])];
   $('chips').innerHTML = opts.map(([k, l]) => `<button class="pill${filter === k ? ' on' : ''}" type="button" role="tab" aria-selected="${filter === k}" data-f="${k}">${esc(l)}</button>`).join('');
+  const box = $('chips'), on = box.querySelector('.on');
+  if (on && box.scrollWidth > box.clientWidth) box.scrollLeft = on.offsetLeft - box.offsetLeft - (box.clientWidth - on.offsetWidth) / 2;
 }
 function tile(p, i) {
   const s = SPORTS[p.s];
   const ar = filter === 'feat' ? '' : `style="aspect-ratio:${p.w}/${p.h}"`;
-  return `<figure class="t rv" style="margin:0;transition-delay:${(i % 6) * 0.08}s"><button class="ph" type="button" data-i="${i}" ${ar} aria-label="${esc(p[lang])}"><img src="${p.src}" alt="${esc(p[lang])}" loading="lazy" width="${p.w}" height="${p.h}"><span class="chip d" style="background:${s.c};color:${s.l ? 'var(--cream)' : 'var(--ink)'}">${esc(s[lang])}</span></button><figcaption class="m">${esc(p[lang].toUpperCase())}</figcaption></figure>`;
+  const wide = p.w > p.h ? '860px' : '430px';
+  const sizes = filter === 'feat' ? `(max-width:900px) 92vw, ${wide}` : '(max-width:760px) 46vw, 430px';
+  return `<figure class="t rv" style="margin:0;transition-delay:${(i % 6) * 0.08}s"><button class="ph" type="button" data-i="${i}" ${ar} aria-label="${esc(p[lang])}"><img src="${web(p.src, 1600)}" srcset="${setOf(p)}" sizes="${sizes}" alt="${esc(p[lang])}" loading="lazy" width="${p.w}" height="${p.h}"><span class="chip d" style="background:${s.c};color:${s.l ? 'var(--cream)' : 'var(--ink)'}">${esc(s[lang])}</span></button><figcaption class="m">${esc(p[lang].toUpperCase())}</figcaption></figure>`;
 }
 function render() {
   list = filter === 'feat' ? FEAT.map(s => P[byIdx(s)]) : filter === 'all' ? P : P.filter(p => p.s === filter);
@@ -341,15 +436,24 @@ $('chips').addEventListener('click', e => { const b = e.target.closest('[data-f]
 $('all').addEventListener('click', () => { filter = 'all'; render(); $('chips').scrollIntoView({block: 'start'}); });
 
 // lightbox
-function show(i) { cur = (i + list.length) % list.length; const p = list[cur]; $('lbi').src = p.src; $('lbi').alt = p[lang]; $('lbc').textContent = p[lang]; }
-$('gal').addEventListener('click', e => { const b = e.target.closest('.ph'); if (!b) return; show(+b.dataset.i); $('lb').classList.add('on'); $('lbx').focus(); });
+function show(i) { cur = (i + list.length) % list.length; const p = list[cur]; $('lbi').src = web(p.src, 1600); $('lbi').alt = p[lang]; $('lbc').textContent = p[lang]; }
+$('gal').addEventListener('click', e => { const b = e.target.closest('.ph'); if (!b) return; show(+b.dataset.i); $('lb').classList.add('on'); document.documentElement.classList.add('lock'); $('lbx').focus({focusVisible: false}); });
+function closeLb() { $('lb').classList.remove('on'); document.documentElement.classList.remove('lock'); }
+// deslizar con el dedo para pasar fotos
+let tx = null, ty = 0;
+$('lb').addEventListener('touchstart', e => { tx = e.touches.length === 1 ? e.touches[0].clientX : null; ty = e.touches[0].clientY; }, {passive: true});
+$('lb').addEventListener('touchend', e => {
+  if (tx === null) return;
+  const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = null;
+  if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) show(cur + (dx < 0 ? 1 : -1));
+}, {passive: true});
 $('lbp').addEventListener('click', () => show(cur - 1));
 $('lbn').addEventListener('click', () => show(cur + 1));
-$('lbx').addEventListener('click', () => $('lb').classList.remove('on'));
-$('lb').addEventListener('click', e => { if (e.target === $('lb')) $('lb').classList.remove('on'); });
+$('lbx').addEventListener('click', () => closeLb());
+$('lb').addEventListener('click', e => { if (e.target === $('lb')) closeLb(); });
 document.addEventListener('keydown', e => {
   if (!$('lb').classList.contains('on')) return;
-  if (e.key === 'Escape') $('lb').classList.remove('on');
+  if (e.key === 'Escape') closeLb();
   if (e.key === 'ArrowLeft') show(cur - 1);
   if (e.key === 'ArrowRight') show(cur + 1);
 });
@@ -375,11 +479,21 @@ bio.observe($('contact'));
 
 // nav + language
 addEventListener('scroll', () => $('nav').classList.toggle('solid', scrollY > 60), {passive: true});
+const WA_MSG = {
+  es: 'Hola, Ana. Vi tu portafolio y quiero una cotización.\nDeporte o evento: \nFecha: \nLugar: ',
+  en: 'Hi Ana, I saw your portfolio and would like a quote.\nSport or event: \nDate: \nPlace: '
+};
+function setMenu(open) { $('nav').classList.toggle('open', open); $('burger').setAttribute('aria-expanded', open); }
+$('burger').addEventListener('click', () => setMenu(!$('nav').classList.contains('open')));
+$('menu').addEventListener('click', e => { if (e.target.closest('a,button')) setMenu(false); });
+document.addEventListener('click', e => { if (!e.target.closest('#nav')) setMenu(false); });
 function applyLang() {
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-es]').forEach(el => { el.textContent = el.dataset[lang]; });
   document.querySelectorAll('[data-es-html]').forEach(el => { el.innerHTML = lang === 'es' ? el.dataset.esHtml : el.dataset.enHtml; });
-  document.querySelectorAll('[data-lang]').forEach(b => b.textContent = lang === 'es' ? 'EN' : 'ES');
+  document.title = lang === 'es' ? 'Ana Estrada · Fotografía deportiva en Chihuahua' : 'Ana Estrada · Sports Photographer';
+  $('cv').href = lang === 'es' ? 'CV_Ana_Estrada_Fotografia_Deportiva.pdf' : 'CV_Ana_Estrada_EN.pdf';
+  document.querySelectorAll('[data-wa]').forEach(a => a.href = 'https://wa.me/526146026040?text=' + encodeURIComponent(WA_MSG[lang]));
   marquees(); heroCap(); render();
 }
 document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
