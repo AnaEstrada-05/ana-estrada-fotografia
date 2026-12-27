@@ -74,6 +74,7 @@ a{color:inherit}
   <a class="logo s" href="#top">ana.estrada</a>
   <div class="links">
     <a class="pill opt" href="#work" data-es="TRABAJO" data-en="WORK">TRABAJO</a>
+    <a class="pill opt" href="#video">VIDEO</a>
     <a class="pill opt" href="#services" data-es="SERVICIOS" data-en="SERVICES">SERVICIOS</a>
     <a class="pill opt" href="#about" data-es="SOBRE MÍ" data-en="ABOUT">SOBRE MÍ</a>
     <button class="pill opt" type="button" data-lang aria-label="Cambiar idioma / Switch language" data-es="EN" data-en="ES">EN</button>
@@ -82,6 +83,7 @@ a{color:inherit}
   </div>
   <div class="menu d" id="menu">
     <a href="#work" data-es="TRABAJO" data-en="WORK">TRABAJO</a>
+    <a href="#video">VIDEO</a>
     <a href="#services" data-es="SERVICIOS" data-en="SERVICES">SERVICIOS</a>
     <a href="#about" data-es="SOBRE MÍ" data-en="ABOUT">SOBRE MÍ</a>
     <a href="#contact" data-es="CONTACTO" data-en="CONTACT">CONTACTO</a>
@@ -212,6 +214,41 @@ a{color:inherit}
   <div class="more" id="more"><button class="pill" type="button" id="all" data-es="VER LAS 48 FOTOS →" data-en="SEE ALL 48 FRAMES →">VER LAS 48 FOTOS →</button></div>
 </section>
 <div class="cur m" id="cur" aria-hidden="true">VIEW ↗</div>
+
+<style>
+.reels{background:var(--orange);padding:clamp(70px,9vw,120px) max(4vw,16px);overflow:hidden}
+.reels>*{max-width:1320px;margin-inline:auto}
+.reels .m{margin-top:0;margin-bottom:10px}
+.reels h2{font-size:clamp(72px,13vw,200px)}
+.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-content:space-between;gap:28px;margin-top:44px}
+.vid{margin:0}
+.vp{position:relative;aspect-ratio:9/16;background:var(--ink);border:3px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:8px 8px 0 var(--ink)}
+.vp video{display:block;width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;width:100%;padding:0 0 26px;display:grid;place-items:end center;border:0;background:none;cursor:pointer}
+.play svg{width:76px;height:76px;padding:20px 17px 20px 23px;border-radius:50%;background:var(--lime);border:3px solid var(--ink);transition:transform .35s var(--spring)}
+.play:hover svg{transform:scale(1.12)}
+.vp.on .play{display:none}
+.vid figcaption{margin-top:20px}
+.vid b{display:block;font-size:28px;margin-bottom:6px}
+@media(max-width:1000px){
+.row{--g:max(4vw,16px);display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--g);margin:28px calc(-1*var(--g)) 0;padding:4px var(--g) 14px;max-width:none;scrollbar-width:none}
+.row::-webkit-scrollbar{display:none}
+.vid{flex:0 0 min(70vw,300px);scroll-snap-align:start}
+.vid.rv{transform:none}
+.vp{box-shadow:5px 5px 0 var(--ink)}
+.vid b{font-size:24px}
+}
+</style>
+<section class="reels" id="video">
+  <p class="m" data-es="TOCA PARA VER" data-en="TAP TO WATCH">TOCA PARA VER</p>
+  <h2 class="d rv" data-es="EN VIDEO" data-en="ON VIDEO">EN VIDEO</h2>
+  <div class="row">
+    <figure class="vid rv"><div class="vp"><video src="video/lazo.mp4" poster="video/lazo.webp" preload="none" playsinline width="720" height="1280" aria-label="LAZADA EL SILENCIO"></video><button class="play" type="button" aria-label="Reproducir: LAZADA EL SILENCIO"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button></div><figcaption><b class="d" data-es="LAZADA EL SILENCIO" data-en="EL SILENCIO ROPING">LAZADA EL SILENCIO</b><span class="m" data-es="Lazo en Chihuahua · 19 s" data-en="Team roping in Chihuahua · 19 s">Lazo en Chihuahua · 19 s</span></figcaption></figure>
+    <figure class="vid rv"><div class="vp"><video src="video/edicion.mp4" poster="video/edicion.webp" preload="none" playsinline width="720" height="1280" aria-label="EDICIÓN PARA REDES"></video><button class="play" type="button" aria-label="Reproducir: EDICIÓN PARA REDES"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button></div><figcaption><b class="d" data-es="EDICIÓN PARA REDES" data-en="SOCIAL VIDEO EDITING">EDICIÓN PARA REDES</b><span class="m" data-es="Edición para @carlosefin · 2 min" data-en="Edited for @carlosefin · 2 min">Edición para @carlosefin · 2 min</span></figcaption></figure>
+    <figure class="vid rv"><div class="vp"><video src="video/detras-de-camaras.mp4" poster="video/detras-de-camaras.webp" preload="none" playsinline width="720" height="1280" aria-label="DETRÁS DE CÁMARAS"></video><button class="play" type="button" aria-label="Reproducir: DETRÁS DE CÁMARAS"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button></div><figcaption><b class="d" data-es="DETRÁS DE CÁMARAS" data-en="BEHIND THE SCENES">DETRÁS DE CÁMARAS</b><span class="m" data-es="Un día fotografiando lazo · 18 s" data-en="A day shooting team roping · 18 s">Un día fotografiando lazo · 18 s</span></figcaption></figure>
+    <figure class="vid rv"><div class="vp"><video src="video/deporte.mp4" poster="video/deporte.webp" preload="none" playsinline width="720" height="1280" aria-label="DEL LENTE A LA CANCHA"></video><button class="play" type="button" aria-label="Reproducir: DEL LENTE A LA CANCHA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button></div><figcaption><b class="d" data-es="DEL LENTE A LA CANCHA" data-en="FROM LENS TO COURT">DEL LENTE A LA CANCHA</b><span class="m" data-es="Fútbol y basquetbol · 12 s" data-en="Soccer and basketball · 12 s">Fútbol y basquetbol · 12 s</span></figcaption></figure>
+  </div>
+</section>
 
 <style>
 .svc{background:var(--ink);color:var(--cream);padding:clamp(70px,9vw,120px) max(4vw,16px)}
@@ -456,6 +493,15 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeLb();
   if (e.key === 'ArrowLeft') show(cur - 1);
   if (e.key === 'ArrowRight') show(cur + 1);
+});
+
+// videos: no se descargan hasta que alguien los toca; solo suena uno a la vez
+document.querySelectorAll('.vp').forEach(box => {
+  const v = box.querySelector('video'), btn = box.querySelector('.play');
+  const stop = () => { box.classList.remove('on'); v.controls = false; };
+  btn.addEventListener('click', () => { box.classList.add('on'); v.controls = true; v.play().catch(stop); v.focus({preventScroll: true}); });
+  v.addEventListener('play', () => document.querySelectorAll('.vp video').forEach(o => { if (o !== v) o.pause(); }));
+  v.addEventListener('ended', () => { stop(); v.load(); });
 });
 
 // custom cursor
